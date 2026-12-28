@@ -37,4 +37,4 @@ This is an early version. If something breaks, [open an issue](https://github.co
 
 ## Credits
 
-Type is set in Selawik by Microsoft. Map data comes from [Natural Earth](https://www.naturalearthdata.com).
+Type is set in Selawik by Microsoft, under the [SIL Open Font License](SELAWIK-LICENSE.txt). Map data comes from [Natural Earth](https://www.naturalearthdata.com).
