@@ -1,5 +1,7 @@
 # metromedia
 
+[![downloads](https://img.shields.io/github/downloads/pratyakshm/metromedia/total?style=flat-square&label=downloads&color=0050EF)](https://github.com/pratyakshm/metromedia/releases)
+
 A photo and video gallery for Android, with the big type, bold color and swinging pages of Windows Phone.
 
 **[Download the latest version](https://github.com/pratyakshm/metromedia/releases)** (Android 10 or newer)
